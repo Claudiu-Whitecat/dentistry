@@ -1,0 +1,52 @@
+@charset "UTF-8";
+@import '@nuxt/ui';
+@import 'tailwindcss';
+@import './reset.css';
+@import './global.css';
+
+:root {
+  --system-fonts: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro;
+
+  /* TRANSITIONS */
+  --ease-in-sine: cubic-bezier(0.12, 0, 0.39, 0);
+  --ease-out-sine: cubic-bezier(0.61, 1, 0.88, 1);
+  --expo-smoothing: cubic-bezier(0.16, 1, 0.3, 1);
+
+}
+
+@theme inline {
+  /* FONT FAMILIES */
+  --ff-primary: Roboto, var(--system-fonts), sans-serif;
+  --ff-secondary: Poppins, var(--system-fonts), sans-serif;
+
+  /* COLOUR */
+  --color-primary: rgba(242, 52, 100, 1);
+  --color-secondary: rgba(20, 100, 242, 1);
+  --color-tertiary: rgba(242, 242, 242, 1);
+
+  --color-brand: rgba(242, 100, 242, 1);
+  --color-info: rgba(44, 201, 198, 1);
+  --color-success: rgba(86, 174, 88, 1);
+  --color-warning: hsl(0, 98%, 65%);
+  --color-error: hsl(0, 98%, 65%);
+  --color-neutral: rgb(224, 224, 224);
+
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+
+  /* BREAKPOINTS (valoarea reprezintă min-width, nu max-width) */
+  --breakpoint-sm: 40rem; /* 640px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 64rem; /* 1024px */
+  --breakpoint-xl: 80rem; /* 1280px */
+  --breakpoint-2xl: 96rem; /* 1536px */
+}
+.container {
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media screen and  (min-width:40rem) {
+  .container {
+    padding-inline: 1.25rem;
+  }
+}

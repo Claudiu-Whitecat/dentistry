@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "winners",
+  "info": {
+    "singularName": "winner",
+    "pluralName": "winners",
+    "displayName": "Winner"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "prize": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::prize.prize",
+      "inversedBy": "winners"
+    },
+    "week": {
+      "type": "integer",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    }
+  }
+}
